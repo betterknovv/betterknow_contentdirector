@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+  <script type="module" src="/@vite/client"></script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>김지수 | 로컬 콘텐츠 디렉터 포트폴리오</title>
@@ -39,8 +41,8 @@
   </script>
 
   <!-- Link Custom External Stylesheets -->
-  <link rel="stylesheet" href="style.css">
-</head>
+  <link rel="stylesheet" href="/style.css">
+<script src="/_aistudio-iframe.js"></script></head>
 <body class="bg-stone-50/20 text-stone-900 overflow-x-hidden antialiased">
 
   <!-- HEADER NAVIGATION -->
@@ -49,7 +51,7 @@
       <!-- Logo brand title -->
       <a href="#hero" class="flex items-center gap-3 group text-left cursor-pointer focus:outline-none">
         <img
-          src="assets/profile.jpg"
+          src="/assets/profile.jpg"
           alt="김지수 프로필"
           class="w-9 h-9 rounded-full object-cover border border-brand-pink-200 shadow-xs transition-transform duration-300 group-hover:scale-105"
         />
@@ -227,7 +229,7 @@
         <div class="lg:col-span-5 space-y-8 flex flex-col items-center lg:items-start text-center lg:text-left">
           <div class="relative w-56 h-56 sm:w-64 sm:h-64 rounded-full overflow-hidden shadow-md border-4 border-white ring-8 ring-[#FFF0F2]">
             <img
-              src="assets/profile.jpg"
+              src="/assets/profile.jpg"
               alt="김지수"
               class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
             />
@@ -718,7 +720,7 @@
       <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 pb-12 border-b border-stone-800 items-start">
         <div class="md:col-span-6 space-y-4">
           <div class="flex items-center gap-3">
-            <img src="assets/profile.jpg" alt="profile" class="w-9 h-9 rounded-full object-cover border border-stone-700" />
+            <img src="/assets/profile.jpg" alt="profile" class="w-9 h-9 rounded-full object-cover border border-stone-700" />
             <h4 class="text-white font-sans font-bold text-lg tracking-tight">김지수</h4>
           </div>
           <p class="text-xs sm:text-sm text-stone-400 leading-relaxed font-light max-w-sm">
@@ -784,6 +786,6 @@
   </div>
 
   <!-- Inject runtime main script -->
-  <script src="script.js"></script>
+  <script src="/script.js"></script>
 </body>
 </html>
